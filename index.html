@@ -5,13 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>삼대몸학당 | 온 가족 몸을 배우는 곳</title>
 <meta name="description" content="학생부터 할머니·할아버지까지, 자세와 통증과 운동을 가족 이야기로 쉽게 배우는 삼대몸학당입니다.">
-<link rel="icon" type="image/webp" href="logo.webp">
-<link rel="apple-touch-icon" href="logo.webp">
+<link rel="icon" type="image/png" href="images/favicon.png">
+<link rel="apple-touch-icon" href="images/favicon.png">
 <meta property="og:type" content="website">
 <meta property="og:title" content="삼대몸학당 | 온 가족 몸을 배우는 곳">
 <meta property="og:description" content="학생부터 할머니·할아버지까지, 자세와 통증과 운동을 가족 이야기로 쉽게 배워요.">
 <meta property="og:url" content="https://momhakdang.vercel.app/">
-<meta property="og:image" content="https://momhakdang.vercel.app/character.webp">
+<meta property="og:image" content="https://momhakdang.vercel.app/images/og.png">
 <style>
   :root{--mint:#2f9e7e;--mint-light:#dff3ec;--brown:#3d2b1f;--beige:#f7f0e3;--cream:#fffaf0}
   *{box-sizing:border-box} body{margin:0;font-family:"Malgun Gothic","Apple SD Gothic Neo",sans-serif;background:var(--beige);color:var(--brown)}
@@ -35,15 +35,22 @@
   .card ul{margin:0;padding-left:18px;color:#6b5543;line-height:1.8}
   .channels{display:flex;flex-wrap:wrap;gap:12px} .channels a,.channels span{padding:12px 20px;border-radius:999px;background:var(--cream);border:1px solid #eadfc9;color:var(--brown);text-decoration:none;font-weight:700}
   @media(max-width:850px){.block .cards{grid-template-columns:1fr}header{align-items:flex-start;flex-direction:column}.hero{grid-template-columns:1fr;padding-top:36px}h1{font-size:44px}.cards{grid-template-columns:1fr 1fr}}
+  header{flex-wrap:wrap;row-gap:8px;z-index:5} .top-channels{display:flex;gap:14px;font-size:13px;margin-left:auto}
+  .top-channels a{color:var(--mint);text-decoration:none;font-weight:700}
+  .block{border-top:1px solid #eadfc9;padding-top:40px} .cat{display:block;width:100%;max-width:720px;height:auto;border-radius:20px;margin:0 auto 20px}
+  .block .channels{margin-top:20px} .card p{font-size:15px}
+  .warn{background:#fdecea;border:2px solid #b5452f;border-radius:14px;padding:18px;font-size:19px;font-weight:700;line-height:1.6}
+  .big h2{font-size:38px} .big .lead,.big .card p{font-size:21px} .big .card h3{font-size:26px} .big .channels a{font-size:20px;padding:18px 28px}
+  @media(max-width:850px){header{position:static} nav{gap:10px 16px} .top-channels{margin-left:0}}
 </style>
 </head>
 <body>
 <header>
   <div class="brand"><img src="logo.webp" alt="삼대몸학당 로고">삼대몸학당</div>
   <nav>
-    <a href="#baby">아기·아이 몸</a><a href="#student">학생 몸</a><a href="#worker">직장인 몸</a>
-    <a href="#housewife">주부 몸</a><a href="#senior">노인 몸</a><a href="#job">직업별 몸</a>
+    <a href="#baby">아기·아이 몸</a><a href="#student">학생 몸</a><a href="#worker">직장인 몸</a><a href="#housewife">주부 몸</a><a href="#senior">노인 몸</a><a href="#job">직업별 몸</a><a href="#table">가족 식탁</a><a href="#note">몸 공부 노트</a><a href="#symptom">증상별 찾기</a><a href="#about">소개</a>
   </nav>
+  <div class="top-channels"><a href="https://blog.naver.com/momhakdang" target="_blank" rel="noopener">네이버 블로그</a><a href="https://youtube.com/@momhakdang" target="_blank" rel="noopener">유튜브</a><a href="https://instagram.com/momhakdang" target="_blank" rel="noopener">인스타그램</a></div>
 </header>
 <main>
   <section class="hero">
@@ -52,43 +59,83 @@
       <h1>온 가족<br><span class="mint">몸</span>을 배우는 곳</h1>
       <p class="lead">학생부터 할머니·할아버지까지,<br>자세와 통증과 운동을 가족 이야기로 쉽게 배워요.</p>
       <div class="buttons">
-        <a class="btn primary" href="#symptoms">몸 공부 시작하기</a>
-        <a class="btn ghost" href="#symptoms">증상별로 찾기</a>
+        <a class="btn primary" href="#baby">몸 공부 시작하기</a>
+        <a class="btn ghost" href="#symptom">증상별로 찾기</a>
       </div>
     </div>
     <img class="character" src="character.webp" alt="삼대몸학당 물리치료 전공 청년 캐릭터">
   </section>
-  <section class="cards" id="symptoms">
-    <a class="card" href="#student"><h2>거북목</h2><p>목·자세부터 바꿔보는 학생과 직장인의 몸 공부</p></a>
-    <a class="card" href="#worker"><h2>어깨통증</h2><p>어깨·목이 무거운 날 먼저 확인할 것</p></a>
-    <a class="card" href="#housewife"><h2>허리통증</h2><p>허리·척추를 무리 없이 돌보는 생활 습관</p></a>
-    <a class="card" href="#senior"><h2>무릎통증</h2><p>무릎·관절을 아끼며 움직이는 방법</p></a>
+  <section class="block" id="baby">
+    <img class="cat" src="images/baby.png" alt="아기·아이 몸">
+    <h2>아기·아이 몸</h2>
+    <p class="lead">부모가 함께 보는 아기와 아이의 몸 이야기</p>
+    <p class="warn">아기가 축 처지거나, 잘 먹지 못하거나, 한쪽만 움직이거나, 발달이 늦다고 느껴지면 바로 의료기관에서 상담하세요.</p>
+    <div class="cards"><article class="card"><h3>아이 안는 자세</h3><p>글 준비 중</p></article><article class="card"><h3>터미타임</h3><p>글 준비 중</p></article><article class="card"><h3>성장 발달 놀이</h3><p>글 준비 중</p></article><article class="card"><h3>수면 루틴</h3><p>글 준비 중</p></article><article class="card"><h3>아기 목 가누기</h3><p>글 준비 중</p></article><article class="card"><h3>뒤집기·기기</h3><p>글 준비 중</p></article></div>
+    <div class="channels"><a href="https://blog.naver.com/momhakdang" target="_blank" rel="noopener">네이버 블로그</a><a href="https://youtube.com/@momhakdang" target="_blank" rel="noopener">유튜브</a><a href="https://instagram.com/momhakdang" target="_blank" rel="noopener">인스타그램</a></div>
   </section>
-  <section class="block">
-    <h2>누구의 몸을 배울까요</h2>
-    <p class="lead">아래 주제를 하나씩 정리해 올릴 예정이에요.</p>
-    <div class="cards">
-      <article class="card" id="baby"><h3>아기·아이 몸</h3><ul><li>아이 안는 자세</li><li>터미타임</li><li>성장 발달 놀이</li><li>수면 루틴</li></ul></article>
-      <article class="card" id="student"><h3>학생 몸</h3><ul><li>거북목과 스마트폰 자세</li><li>책가방 메는 법</li><li>공부 자세와 의자 높이</li><li>척추측만 자가점검</li></ul></article>
-      <article class="card" id="worker"><h3>직장인 몸</h3><ul><li>목·어깨 통증</li><li>허리통증과 오래 앉기</li><li>손목과 마우스 자세</li><li>운전 자세</li></ul></article>
-      <article class="card" id="housewife"><h3>주부 몸</h3><ul><li>설거지·청소 자세</li><li>아이 안을 때 어깨와 허리</li><li>장바구니 들 때 손목</li><li>집안일 뒤 스트레칭</li></ul></article>
-      <article class="card" id="senior"><h3>노인 몸</h3><ul><li>의자 운동</li><li>낙상 예방 균형 운동</li><li>어깨 움직임 유지</li><li>발바닥 통증과 신발</li></ul></article>
-      <article class="card" id="job"><h3>직업별 몸</h3><ul><li>요리사: 오래 서기와 칼질</li><li>교사: 서서 일하기</li><li>미용사: 어깨와 손목</li><li>운전기사: 허리와 고관절</li></ul></article>
-    </div>
+  <section class="block" id="student">
+    <img class="cat" src="images/student.png" alt="학생 몸">
+    <h2>학생 몸</h2>
+    <p class="lead">책상과 책가방 앞에서 지키는 학생의 몸</p>
+    <div class="cards"><article class="card"><h3>거북목</h3><p>글 준비 중</p></article><article class="card"><h3>스마트폰 자세</h3><p>글 준비 중</p></article><article class="card"><h3>책가방 메는 법</h3><p>글 준비 중</p></article><article class="card"><h3>공부 자세와 의자 높이</h3><p>글 준비 중</p></article><article class="card"><h3>척추측만 자가점검</h3><p>글 준비 중</p></article></div>
+    <div class="channels"><a href="https://blog.naver.com/momhakdang" target="_blank" rel="noopener">네이버 블로그</a><a href="https://youtube.com/@momhakdang" target="_blank" rel="noopener">유튜브</a><a href="https://instagram.com/momhakdang" target="_blank" rel="noopener">인스타그램</a></div>
   </section>
-  <section class="block" id="channels">
-    <h2>삼대몸학당 채널</h2>
-    <div class="channels">
-      <a href="https://blog.naver.com/momhakdang" target="_blank" rel="noopener">네이버 블로그</a>
-      <a href="https://youtube.com/@momhakdang" target="_blank" rel="noopener">유튜브</a>
-      <a href="https://instagram.com/momhakdang" target="_blank" rel="noopener">인스타그램</a>
-      <a href="https://threads.com/@momhakdang" target="_blank" rel="noopener">스레드</a>
-      <a href="https://tiktok.com/@momhakdang" target="_blank" rel="noopener">틱톡</a>
-      <a href="https://momhakdang.blogspot.com" target="_blank" rel="noopener">구글 블로그</a>
-      <a href="https://momhakdang.tistory.com" target="_blank" rel="noopener">티스토리</a>
-      <a href="https://facebook.com/momhakdang" target="_blank" rel="noopener">페이스북</a>
-      <span>당근: 삼대몸학당 (군포 산본동)</span>
-    </div>
+  <section class="block" id="worker">
+    <img class="cat" src="images/worker.png" alt="직장인 몸">
+    <h2>직장인 몸</h2>
+    <p class="lead">오래 앉아 일하는 날의 목·어깨·허리·손목</p>
+    <div class="cards"><article class="card"><h3>목·어깨 통증</h3><p>글 준비 중</p></article><article class="card"><h3>허리통증과 오래 앉기</h3><p>글 준비 중</p></article><article class="card"><h3>손목과 마우스 자세</h3><p>글 준비 중</p></article><article class="card"><h3>운전 자세</h3><p>글 준비 중</p></article><article class="card"><h3>점심시간 스트레칭</h3><p>글 준비 중</p></article></div>
+    <div class="channels"><a href="https://blog.naver.com/momhakdang" target="_blank" rel="noopener">네이버 블로그</a><a href="https://youtube.com/@momhakdang" target="_blank" rel="noopener">유튜브</a><a href="https://instagram.com/momhakdang" target="_blank" rel="noopener">인스타그램</a></div>
+  </section>
+  <section class="block" id="housewife">
+    <img class="cat" src="images/housewife.png" alt="주부 몸">
+    <h2>주부 몸</h2>
+    <p class="lead">집안일과 육아에 지친 몸을 돌보는 법</p>
+    <div class="cards"><article class="card"><h3>설거지·청소 자세</h3><p>글 준비 중</p></article><article class="card"><h3>아이 안을 때 어깨와 허리</h3><p>글 준비 중</p></article><article class="card"><h3>장바구니 손목</h3><p>글 준비 중</p></article><article class="card"><h3>집안일 뒤 스트레칭</h3><p>글 준비 중</p></article><article class="card"><h3>무릎 아끼는 법</h3><p>글 준비 중</p></article></div>
+    <div class="channels"><a href="https://blog.naver.com/momhakdang" target="_blank" rel="noopener">네이버 블로그</a><a href="https://youtube.com/@momhakdang" target="_blank" rel="noopener">유튜브</a><a href="https://instagram.com/momhakdang" target="_blank" rel="noopener">인스타그램</a></div>
+  </section>
+  <section class="block big" id="senior">
+    <img class="cat" src="images/senior.png" alt="노인 몸">
+    <h2>노인 몸</h2>
+    <p class="lead">할머니·할아버지가 안전하게 움직이는 법</p>
+    <div class="cards"><article class="card"><h3>의자 운동</h3><p>글 준비 중</p></article><article class="card"><h3>낙상 예방 균형 운동</h3><p>글 준비 중</p></article><article class="card"><h3>어깨 움직임 유지</h3><p>글 준비 중</p></article><article class="card"><h3>발바닥 통증과 신발</h3><p>글 준비 중</p></article><article class="card"><h3>계단 오르기</h3><p>글 준비 중</p></article></div>
+    <div class="channels"><a href="https://blog.naver.com/momhakdang" target="_blank" rel="noopener">네이버 블로그</a><a href="https://youtube.com/@momhakdang" target="_blank" rel="noopener">유튜브</a><a href="https://instagram.com/momhakdang" target="_blank" rel="noopener">인스타그램</a></div>
+  </section>
+  <section class="block" id="job">
+    <img class="cat" src="images/job.png" alt="직업별 몸">
+    <h2>직업별 몸</h2>
+    <p class="lead">하는 일에 따라 달라지는 몸 사용법</p>
+    <div class="cards"><article class="card"><h3>요리사: 오래 서기와 칼질</h3><p>글 준비 중</p></article><article class="card"><h3>교사: 서서 일하기</h3><p>글 준비 중</p></article><article class="card"><h3>미용사: 어깨와 손목</h3><p>글 준비 중</p></article><article class="card"><h3>운전기사: 허리와 고관절</h3><p>글 준비 중</p></article><article class="card"><h3>배달·택배: 허리</h3><p>글 준비 중</p></article><article class="card"><h3>간호사·요양보호사: 환자 옮기기</h3><p>글 준비 중</p></article></div>
+    <div class="channels"><a href="https://blog.naver.com/momhakdang" target="_blank" rel="noopener">네이버 블로그</a><a href="https://youtube.com/@momhakdang" target="_blank" rel="noopener">유튜브</a><a href="https://instagram.com/momhakdang" target="_blank" rel="noopener">인스타그램</a></div>
+  </section>
+  <section class="block" id="table">
+    <img class="cat" src="images/table.png" alt="가족 식탁">
+    <h2>가족 식탁</h2>
+    <p class="lead">삼대가 함께 먹는 몸을 위한 밥상</p>
+    <div class="cards"><article class="card"><h3>단백질</h3><p>글 준비 중</p></article><article class="card"><h3>칼슘·뼈</h3><p>글 준비 중</p></article><article class="card"><h3>염증 줄이는 식탁</h3><p>글 준비 중</p></article><article class="card"><h3>노인 식사</h3><p>글 준비 중</p></article><article class="card"><h3>아이 간식</h3><p>글 준비 중</p></article></div>
+    <div class="channels"><a href="https://blog.naver.com/momhakdang" target="_blank" rel="noopener">네이버 블로그</a><a href="https://youtube.com/@momhakdang" target="_blank" rel="noopener">유튜브</a><a href="https://instagram.com/momhakdang" target="_blank" rel="noopener">인스타그램</a></div>
+  </section>
+  <section class="block" id="note">
+    <img class="cat" src="images/note.png" alt="몸 공부 노트">
+    <h2>몸 공부 노트</h2>
+    <p class="lead">몸을 공부하며 남기는 기록</p>
+    <div class="cards"><article class="card"><h3>물리치료 전공 공부 기록</h3><p>글 준비 중</p></article><article class="card"><h3>해부학 쉽게 보기</h3><p>글 준비 중</p></article><article class="card"><h3>자격증 준비 과정</h3><p>글 준비 중</p></article></div>
+    <div class="channels"><a href="https://blog.naver.com/momhakdang" target="_blank" rel="noopener">네이버 블로그</a><a href="https://youtube.com/@momhakdang" target="_blank" rel="noopener">유튜브</a><a href="https://instagram.com/momhakdang" target="_blank" rel="noopener">인스타그램</a></div>
+  </section>
+  <section class="block" id="symptom">
+    <h2>증상별 찾기</h2>
+    <p class="lead">통증이 심하거나 오래가면, 저림이나 힘 빠짐이 있으면 먼저 의료기관 상담을 받으세요.</p>
+    <div class="cards"><article class="card"><h3>거북목</h3><p>원인 · 자가점검 · 운동 · 주의사항 글 준비 중</p></article><article class="card"><h3>어깨통증</h3><p>원인 · 자가점검 · 운동 · 주의사항 글 준비 중</p></article><article class="card"><h3>허리통증</h3><p>원인 · 자가점검 · 운동 · 주의사항 글 준비 중</p></article><article class="card"><h3>무릎통증</h3><p>원인 · 자가점검 · 운동 · 주의사항 글 준비 중</p></article></div>
+    <div class="channels"><a href="https://blog.naver.com/momhakdang" target="_blank" rel="noopener">네이버 블로그</a><a href="https://youtube.com/@momhakdang" target="_blank" rel="noopener">유튜브</a><a href="https://instagram.com/momhakdang" target="_blank" rel="noopener">인스타그램</a></div>
+  </section>
+  <section class="block" id="about">
+    <img class="cat" src="character.webp" alt="삼대몸학당 캐릭터">
+    <h2>삼대몸학당 소개</h2>
+    <p class="lead">삼대(三代) 가족이 함께 몸을 배우는 학당이라는 뜻이에요. 온 가족 몸을 배우는 곳, 조선 서당의 마음과 현대의 몸 지식으로 쉽게 풀어 갑니다.</p>
+    <h3>문의 방법</h3>
+    <p class="lead">아래 채널의 댓글이나 메시지로 남겨 주세요.</p>
+    <div class="channels"><a href="https://blog.naver.com/momhakdang" target="_blank" rel="noopener">네이버 블로그</a><a href="https://youtube.com/@momhakdang" target="_blank" rel="noopener">유튜브</a><a href="https://instagram.com/momhakdang" target="_blank" rel="noopener">인스타그램</a><a href="https://threads.com/@momhakdang" target="_blank" rel="noopener">스레드</a><a href="https://tiktok.com/@momhakdang" target="_blank" rel="noopener">틱톡</a><a href="https://momhakdang.blogspot.com" target="_blank" rel="noopener">구글 블로그</a><a href="https://momhakdang.tistory.com" target="_blank" rel="noopener">티스토리</a><a href="https://facebook.com/momhakdang" target="_blank" rel="noopener">페이스북</a></div>
+    <p class="lead">당근: 삼대몸학당 (군포 산본동)</p>
   </section>
 </main>
 <footer>
