@@ -5,6 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>삼대몸학당 | 온 가족 몸을 배우는 곳</title>
 <meta name="description" content="학생부터 할머니·할아버지까지, 자세와 통증과 운동을 가족 이야기로 쉽게 배우는 삼대몸학당입니다.">
+<link rel="icon" type="image/webp" href="logo.webp">
+<link rel="apple-touch-icon" href="logo.webp">
+<meta property="og:type" content="website">
+<meta property="og:title" content="삼대몸학당 | 온 가족 몸을 배우는 곳">
+<meta property="og:description" content="학생부터 할머니·할아버지까지, 자세와 통증과 운동을 가족 이야기로 쉽게 배워요.">
+<meta property="og:url" content="https://momhakdang.vercel.app/">
+<meta property="og:image" content="https://momhakdang.vercel.app/character.webp">
 <style>
   :root{--mint:#2f9e7e;--mint-light:#dff3ec;--brown:#3d2b1f;--beige:#f7f0e3;--cream:#fffaf0}
   *{box-sizing:border-box} body{margin:0;font-family:"Malgun Gothic","Apple SD Gothic Neo",sans-serif;background:var(--beige);color:var(--brown)}
@@ -22,7 +29,12 @@
   .card{background:var(--cream);border:1px solid #eadfc9;border-radius:20px;padding:24px}
   .card h2{margin:0 0 8px;font-size:22px}.card p{margin:0;color:#6b5543;line-height:1.6}
   footer{padding:34px 5vw;background:var(--brown);color:#f3e7d3;line-height:1.7}
-  @media(max-width:850px){header{align-items:flex-start;flex-direction:column}.hero{grid-template-columns:1fr;padding-top:36px}h1{font-size:44px}.cards{grid-template-columns:1fr 1fr}}
+  html{scroll-behavior:smooth} section,article{scroll-margin-top:100px} a.card{text-decoration:none;color:inherit;display:block}
+  .block{max-width:1280px;margin:auto;padding:10px 5vw 60px} .block>h2{font-size:30px;margin:0 0 18px}
+  .block .cards{padding:0;grid-template-columns:repeat(3,1fr)} .card h3{margin:0 0 8px;font-size:21px}
+  .card ul{margin:0;padding-left:18px;color:#6b5543;line-height:1.8}
+  .channels{display:flex;flex-wrap:wrap;gap:12px} .channels a,.channels span{padding:12px 20px;border-radius:999px;background:var(--cream);border:1px solid #eadfc9;color:var(--brown);text-decoration:none;font-weight:700}
+  @media(max-width:850px){.block .cards{grid-template-columns:1fr}header{align-items:flex-start;flex-direction:column}.hero{grid-template-columns:1fr;padding-top:36px}h1{font-size:44px}.cards{grid-template-columns:1fr 1fr}}
 </style>
 </head>
 <body>
@@ -47,10 +59,36 @@
     <img class="character" src="character.webp" alt="삼대몸학당 물리치료 전공 청년 캐릭터">
   </section>
   <section class="cards" id="symptoms">
-    <article class="card"><h2>거북목</h2><p>목·자세부터 바꿔보는 학생과 직장인의 몸 공부</p></article>
-    <article class="card"><h2>어깨통증</h2><p>어깨·목이 무거운 날 먼저 확인할 것</p></article>
-    <article class="card"><h2>허리통증</h2><p>허리·척추를 무리 없이 돌보는 생활 습관</p></article>
-    <article class="card"><h2>무릎통증</h2><p>무릎·관절을 아끼며 움직이는 방법</p></article>
+    <a class="card" href="#student"><h2>거북목</h2><p>목·자세부터 바꿔보는 학생과 직장인의 몸 공부</p></a>
+    <a class="card" href="#worker"><h2>어깨통증</h2><p>어깨·목이 무거운 날 먼저 확인할 것</p></a>
+    <a class="card" href="#housewife"><h2>허리통증</h2><p>허리·척추를 무리 없이 돌보는 생활 습관</p></a>
+    <a class="card" href="#senior"><h2>무릎통증</h2><p>무릎·관절을 아끼며 움직이는 방법</p></a>
+  </section>
+  <section class="block">
+    <h2>누구의 몸을 배울까요</h2>
+    <p class="lead">아래 주제를 하나씩 정리해 올릴 예정이에요.</p>
+    <div class="cards">
+      <article class="card" id="baby"><h3>아기·아이 몸</h3><ul><li>아이 안는 자세</li><li>터미타임</li><li>성장 발달 놀이</li><li>수면 루틴</li></ul></article>
+      <article class="card" id="student"><h3>학생 몸</h3><ul><li>거북목과 스마트폰 자세</li><li>책가방 메는 법</li><li>공부 자세와 의자 높이</li><li>척추측만 자가점검</li></ul></article>
+      <article class="card" id="worker"><h3>직장인 몸</h3><ul><li>목·어깨 통증</li><li>허리통증과 오래 앉기</li><li>손목과 마우스 자세</li><li>운전 자세</li></ul></article>
+      <article class="card" id="housewife"><h3>주부 몸</h3><ul><li>설거지·청소 자세</li><li>아이 안을 때 어깨와 허리</li><li>장바구니 들 때 손목</li><li>집안일 뒤 스트레칭</li></ul></article>
+      <article class="card" id="senior"><h3>노인 몸</h3><ul><li>의자 운동</li><li>낙상 예방 균형 운동</li><li>어깨 움직임 유지</li><li>발바닥 통증과 신발</li></ul></article>
+      <article class="card" id="job"><h3>직업별 몸</h3><ul><li>요리사: 오래 서기와 칼질</li><li>교사: 서서 일하기</li><li>미용사: 어깨와 손목</li><li>운전기사: 허리와 고관절</li></ul></article>
+    </div>
+  </section>
+  <section class="block" id="channels">
+    <h2>삼대몸학당 채널</h2>
+    <div class="channels">
+      <a href="https://blog.naver.com/momhakdang" target="_blank" rel="noopener">네이버 블로그</a>
+      <a href="https://youtube.com/@momhakdang" target="_blank" rel="noopener">유튜브</a>
+      <a href="https://instagram.com/momhakdang" target="_blank" rel="noopener">인스타그램</a>
+      <a href="https://threads.com/@momhakdang" target="_blank" rel="noopener">스레드</a>
+      <a href="https://tiktok.com/@momhakdang" target="_blank" rel="noopener">틱톡</a>
+      <a href="https://momhakdang.blogspot.com" target="_blank" rel="noopener">구글 블로그</a>
+      <a href="https://momhakdang.tistory.com" target="_blank" rel="noopener">티스토리</a>
+      <a href="https://facebook.com/momhakdang" target="_blank" rel="noopener">페이스북</a>
+      <span>당근: 삼대몸학당 (군포 산본동)</span>
+    </div>
   </section>
 </main>
 <footer>
